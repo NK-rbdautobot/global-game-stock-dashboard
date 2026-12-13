@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-12T11:44:24Z",
+  "generated_at_utc": "2026-12-13T09:28:52Z",
   "financial_archive": {
     "source": "Google Sheets per-company tabs; Nexon excluded until cleaned",
     "sheet_url": "https://docs.google.com/spreadsheets/d/1jzdID-ZY39VhKgHdvpSIcGiJq0Gk_qsOj1k6hNi3jh8/edit",
@@ -3839,6 +3839,18 @@
         "integrated_note": "- 하드웨어 가격 상승으로 콘솔 보급 확대가 어려워지자 플랫폼사가 기기 판매 대신 구독·스트리밍으로 유저 접점을 유지하려는 전략으로 해석됨. 특히 Microsoft는 Xbox 하드웨어 밖의 TV·모바일 등으로 플레이 환경을 넓혀 왔고, Sony도 원격 플레이 기기였던 PS Portal을 클라우드 보급 수단으로 활용하는 등 양사 모두 '기기 없는 콘솔 게임' 쪽으로 무게를 옮기는 흐름으로 보임\n- 스태디아 실패 당시와 달리 이번에는 자체 퍼스트파티 라인업을 가진 콘솔사가 주도하고 5G·데이터센터 인프라도 개선돼 조건은 나아졌으나, 클라우드 역시 데이터센터 서버를 필요로 하는 만큼 AI 수요발 반도체 가격 상승이 서비스 운영 원가와 구독료에도 영향을 줄 수 있다는 점은 변수임\n- 장르별로는 입력 지연에 덜 민감한 RPG·어드벤처·싱글 플레이 타이틀이 클라우드에 상대적으로 유리할 것으로 보이며, 게임사 입장에서는 PS Plus 카탈로그나 TV·스마트폰 스트리밍이 새 유통 채널이 될 수 있어 향후 클라우드 카탈로그 편입 조건과 국내 유저 이용 지표를 모니터링할 필요가 있음"
       },
       {
+        "company_ko": "닌텐도",
+        "title_ko": "[글로벌/경쟁사] IO Interactive <007 First Light>, 글로벌 판매 500만 장 돌파…2027년 2월 유료 DLC·3/18 Switch 2 버전 출시",
+        "summary_ko": "- IO Interactive(IOI)는 12/12 제임스 본드의 탄생기를 새롭게 그린 <007 First Light>의 전 세계 판매량이 500만 장을 넘었다고 발표함. 아직 플레이하지 않은 유저를 대상으로 무료 체험판인 'Free Starter Pack'도 제공 중임\n- 이번 주에는 무료 DLC 'You Only Live Once'를 업데이트함. 신규 게임 모드 2종, 새 가젯 'G2 Glasses', 훈련 시뮬레이션 모드 TacSim에서 얻을 수 있는 무기·의상 스킨이 추가됨\n- 12/11에는 가수 Doja Cat이 등장하는 '00 미션' DLC 'Crown of the Aleph'를 공개했으며, 2027년 2월 출시 예정임\n- Switch 2 버전은 2027년 3/18 출시 예정이며, 출시 시점에 그동안의 업데이트가 모두 포함됨. 예약 구매 특전은 'GoldenEye 007' 슈트임\n[Comment]\n- IOI가 <HITMAN> 시리즈에서 써 온 운영 방식(정기 무료 업데이트, 무료 체험판 'Free Starter Pack', 유료 미션 DLC)을 <007 First Light>에도 그대로 적용한 것으로 보임. 출시 이후 무료 콘텐츠로 기존 유저를 붙잡고, 유명 인사가 참여한 유료 DLC와 신규 플랫폼 출시로 판매를 이어 가는 구조로 해석됨\n- Switch 2 버전은 지금까지의 업데이트를 모두 담아 출시되는 만큼 사실상 완전판 성격이며, 2027년 2월 DLC에 이어 3월 Switch 2 출시로 판매량을 한 번 더 끌어올리려는 일정으로 보임. IOI는 2025년 Switch 2 출시 시기에 <HITMAN World of Assassination> Switch 2 버전을 내놓은 바 있어, 닌텐도 플랫폼에서 AAA 서드파티 수요를 확인하는 두 번째 시험대가 될 전망임\n- 다만 500만 장은 전 플랫폼 누적 수치로, 플랫폼별 비중과 매출 규모는 공개되지 않음. Switch 2에서 대형 서드파티 AAA 타이틀의 판매 성과는 아직 검증 사례가 적어, 3월 출시 이후 초기 판매 추이와 DLC 반응을 함께 볼 필요가 있음",
+        "original_title": "007 First Light Unveils Free DLC, First '00 Mission' And Surpasses Five Million Sales",
+        "url": "https://www.nintendolife.com/news/2026/12/007-first-light-unveils-free-dlc-first-00-mission-and-surpasses-five-million-sales",
+        "published_at": "2026. 12. 12",
+        "published_key": "2026-12-12 00:00:00",
+        "score": "",
+        "keyword": "IO Interactive",
+        "integrated_note": "- IOI가 <HITMAN> 시리즈에서 써 온 운영 방식(정기 무료 업데이트, 무료 체험판 'Free Starter Pack', 유료 미션 DLC)을 <007 First Light>에도 그대로 적용한 것으로 보임. 출시 이후 무료 콘텐츠로 기존 유저를 붙잡고, 유명 인사가 참여한 유료 DLC와 신규 플랫폼 출시로 판매를 이어 가는 구조로 해석됨\n- Switch 2 버전은 지금까지의 업데이트를 모두 담아 출시되는 만큼 사실상 완전판 성격이며, 2027년 2월 DLC에 이어 3월 Switch 2 출시로 판매량을 한 번 더 끌어올리려는 일정으로 보임. IOI는 2025년 Switch 2 출시 시기에 <HITMAN World of Assassination> Switch 2 버전을 내놓은 바 있어, 닌텐도 플랫폼에서 AAA 서드파티 수요를 확인하는 두 번째 시험대가 될 전망임\n- 다만 500만 장은 전 플랫폼 누적 수치로, 플랫폼별 비중과 매출 규모는 공개되지 않음. Switch 2에서 대형 서드파티 AAA 타이틀의 판매 성과는 아직 검증 사례가 적어, 3월 출시 이후 초기 판매 추이와 DLC 반응을 함께 볼 필요가 있음"
+      },
+      {
         "company_ko": "소니",
         "title_ko": "[국내/동향] 칩플레이션에 PS5 디지털 에디션 정가 약 86만 원…Sony·Microsoft, 국내 클라우드 게임 확대하며 스트리밍 전용 기기 수요 상승",
         "summary_ko": "- AI 데이터센터와 연구기관이 전 세계 반도체 공급을 흡수하면서 게임용 PC 부품·완제품과 콘솔 가격이 동반 상승했고, PS5는 가격 인상이 거듭돼 가장 저렴한 디지털 에디션 정가가 약 86만 원에 달함. 이에 비주류로 여겨지던 클라우드 게임이 대안으로 부상하는 흐름임\n- Sony Interactive Entertainment(SIE)는 10월 PS5 본체 없이 콘솔 게임을 즐길 수 있는 '클라우드 게임 서비스'를 국내 출시함. PS Plus 프리미엄 구독자는 카탈로그 내 수백 종의 게임을 클라우드로 플레이할 수 있고, 구독에 포함되지 않은 게임도 구매해 보유하면 클라우드 실행이 가능함. 또 PS5 가격의 절반에도 못 미치는 스트리밍 전용 휴대 기기 'PlayStation Portal'의 전용 버전을 최근 한국·일본에 출시함\n- Microsoft Xbox는 삼성과 손잡고 2021년 이후 출시된 삼성 스마트 TV에서 Xbox 앱과 컨트롤러만으로 게임을 즐길 수 있도록 했으며, 최근 <GTA VI> 발매를 계기로 양사가 클라우드 게임 마케팅을 강화하고 있음\n- 반면 Google은 2019년 '스태디아'를 출시했으나 타이틀 라인업 부족과 입력 지연·화질 저하로 2023년 철수한 바 있음. 시장조사 기업 Fortune Business Insights는 11월 보고서에서 모바일 클라우드 게임이 시장 성장을 크게 촉진할 것으로 전망하면서도 지연 시간·응답성 문제를 주요 저해 요인으로 꼽음\n- ※ 대전·레이싱 등 빠른 반응이 필요한 장르는 여전히 원활한 플레이가 어렵고, 실물 저장매체 폐지에도 거부감이 큰 상황이라 스트리밍 기반 게임 환경에 소비자가 익숙해지기까지 예상보다 긴 시간이 필요할 수 있다는 지적임\n[Comment]\n- 하드웨어 가격 상승으로 콘솔 보급 확대가 어려워지자 플랫폼사가 기기 판매 대신 구독·스트리밍으로 유저 접점을 유지하려는 전략으로 해석됨. 특히 Microsoft는 Xbox 하드웨어 밖의 TV·모바일 등으로 플레이 환경을 넓혀 왔고, Sony도 원격 플레이 기기였던 PS Portal을 클라우드 보급 수단으로 활용하는 등 양사 모두 '기기 없는 콘솔 게임' 쪽으로 무게를 옮기는 흐름으로 보임\n- 스태디아 실패 당시와 달리 이번에는 자체 퍼스트파티 라인업을 가진 콘솔사가 주도하고 5G·데이터센터 인프라도 개선돼 조건은 나아졌으나, 클라우드 역시 데이터센터 서버를 필요로 하는 만큼 AI 수요발 반도체 가격 상승이 서비스 운영 원가와 구독료에도 영향을 줄 수 있다는 점은 변수임\n- 장르별로는 입력 지연에 덜 민감한 RPG·어드벤처·싱글 플레이 타이틀이 클라우드에 상대적으로 유리할 것으로 보이며, 게임사 입장에서는 PS Plus 카탈로그나 TV·스마트폰 스트리밍이 새 유통 채널이 될 수 있어 향후 클라우드 카탈로그 편입 조건과 국내 유저 이용 지표를 모니터링할 필요가 있음",
@@ -6321,18 +6333,6 @@
         "score": "",
         "keyword": "Nintendo",
         "integrated_note": "- 출시 2년차에 접어든 Switch 2는 하드웨어 판매가 꺾였으나 소프트웨어·디지털 비중이 높아지며 수익성이 개선되는, 전형적인 플랫폼 2년차 구조를 보이는 것으로 해석됨\n- 다만 영업이익 증가분에는 미국 관세 환급이라는 일회성 요인이 포함돼 있어, 하반기에는 연말 신작 효과로 설치 기반을 얼마나 늘리는지가 실적의 핵심 변수가 될 전망임"
-      },
-      {
-        "company_ko": "닌텐도",
-        "title_ko": "[일본/경쟁사] Nintendo 재고 JPY 8,146억으로 사상 최대…메모리 대란 대비해 부품·완제품 비축",
-        "summary_ko": "- Nintendo의 9/30 기준 재고자산이 JPY 약 8,146억 (KRW 약 7.7조)으로 사상 최대를 기록함. 직전 분기 JPY 약 5,398억에서 크게 늘어난 규모임\n- 전 세계적인 RAM 부족 속에서 추가 가격 인상을 피하거나 늦추기 위해 재고를 쌓은 것으로, Nintendo Patents Watch는 게임사로서는 천문학적인 수치지만 메모리 비용 상승에 대비한 헤지 성격이라고 분석함\n- Nintendo는 Switch 2 출시 전에도 상당한 재고를 확보한 바 있으며, <젤다의 전설 시간의 오카리나> 리메이크 출시와 젤다 40주년 Switch 2 등과 맞물려 연말 성수기 물량을 최대한 확보하려는 것으로 보임\n- 같은 분기 연구개발비는 JPY 962억 (KRW 약 9,140억)으로 16.8% 증가해, 'Switch 2 Lite' 등 신규 하드웨어 개발설에 힘을 싣는 요인으로 거론됨\n- ※ Nintendo Patents Watch는 3개월간 재고 증가액을 JPY 1,970억으로 집계해 기사 내 직전 분기 수치와 차이가 있음\n[Comment]\n- PS5·Xbox Series X|S가 2020년 출시된 것과 달리 Switch 2는 2025년 출시돼, 원가 압박 국면에서 단기적으로는 경쟁사보다 유리한 위치에 있다는 평가가 나옴\n- Switch Lite가 Switch 출시 2년 반 뒤인 2019년 나온 전례를 적용하면 2027년 연말이 가상의 Switch 2 Lite 출시 시점이 될 수 있으나, 메모리 수급과 경기 여건을 고려하면 쉽지 않을 전망임",
-        "original_title": "Nintendo's Inventory Levels At A Record High As RAM Crisis Continues",
-        "url": "https://www.nintendolife.com/news/2026/11/nintendos-inventory-levels-at-a-record-high-as-ram-crisis-continues",
-        "published_at": "2026. 11. 5",
-        "published_key": "2026-11-05 00:00:00",
-        "score": "",
-        "keyword": "Nintendo",
-        "integrated_note": "- PS5·Xbox Series X|S가 2020년 출시된 것과 달리 Switch 2는 2025년 출시돼, 원가 압박 국면에서 단기적으로는 경쟁사보다 유리한 위치에 있다는 평가가 나옴\n- Switch Lite가 Switch 출시 2년 반 뒤인 2019년 나온 전례를 적용하면 2027년 연말이 가상의 Switch 2 Lite 출시 시점이 될 수 있으나, 메모리 수급과 경기 여건을 고려하면 쉽지 않을 전망임"
       },
       {
         "company_ko": "마이크로소프트",
